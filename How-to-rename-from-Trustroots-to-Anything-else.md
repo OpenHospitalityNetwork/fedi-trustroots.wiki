@@ -11,5 +11,5 @@ see public\img\logo\Placeholder_view_vector.svg
 For the name itself:
 Change the value of brandName in modules\core\client\utils\constants.js and of app: {title and description 
 
-TODO: we should add the brandName to use the same config as app.title or local.title - need to understand how that works first.
+TODO: we should add the brandName to use the same config as app.title or local.title - need to understand how that works first. e.g. not compiling in NavigationLoggedOut but yes in Home.component.js
 
